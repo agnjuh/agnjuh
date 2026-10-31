@@ -23,7 +23,3 @@ In collaborative or professional contexts, additional technical details can be s
 
 ### Contact
 Professional enquiries can be sent through the [contact form](https://agnjuh.github.io/#contact).
-
----
-Picture: Huang B, Medina P, He J, et al. Spatially patterned kidney assembloids recapitulate progenitor self-assembly and enable high-fidelity in vivo disease modeling. Cell Stem Cell. 2025;32(10):1614-1633.e13. doi:10.1016/j.stem.2025.08.013
- 
