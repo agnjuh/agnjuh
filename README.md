@@ -1,4 +1,4 @@
-# Hej, I'm Ágnes
+# Welcome to my GitHub portfolio
 
 Biomedical consultant scientist & molecular biotechnologist bridging wet-lab research and computational biology. Focused on immunology, haematology, cancer biology, neuroscience and cellular plasticity. Member of the Bio-protocol Peer Reviewer Board.
 
